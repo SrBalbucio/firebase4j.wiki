@@ -20,7 +20,7 @@ FirebaseOptions options = FirebaseOptions.fromJSON(new JSONObject()...);
 FirebaseOptions options = FirebaseOptions.fromClasspath("/crendentials.json");
 ```
 
-## Persistência
+## Adicionando Persistência
 Por padrão o Firebase4J **NÃO TEM PERSISTÊNCIA DE DADOS**, nenhum usuário é mantido logado, nenhum dado é cacheado e nenhum documento é salvo para uso offline posterior.
 
 Se você deseja manter essas informações salvas você precisa escolher um provedor de persistência. Atualmente temos apenas duas opções:
