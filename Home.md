@@ -8,7 +8,8 @@ Obviamente, o projeto ainda não está finalizado e eu trabalho com ele a medida
 
 Você pode acompanhar o desenvolvimento pela tabela abaixo:
 
-| Serviço | Status | Previsão |
-| :---:         |     :---:      |          :---: |
-| Auth | Parcialmente completo | -/- |
-| Firestore | Em desenvolvimento | -/- |
+| Serviço | Status | Previsão | Versão Mínima |
+| :---:         |     :---:      |          :---: |          :---: |
+| Auth | Parcialmente completo | -/- |0.0.1|
+| Firestore | Em desenvolvimento | -/- |0.0.2 ALPHA 4|
+| AppCheck Server | Em desenvolvimento | -/- |0.0.2 ALPHA 6|
