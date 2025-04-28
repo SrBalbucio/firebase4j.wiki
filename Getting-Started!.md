@@ -35,7 +35,7 @@ options.setPersistent(new FilePersistent(new File("firebase.persistent")));
 ```
 
 ## Adicionando suporte ao SDK Admin
-O Firebase Admin SDK oficial para Java não contém algumas funções e no firebase4j eu decidi dar suporte a algumas funções que considero necessárias. Obviamente as funções para o SDK Admin não devem ser utilizadas nas aplicações distribuíveis para usuários finais.
+O Firebase Admin SDK oficial para Java não contém algumas funções e no firebase4j eu decidi dar suporte as que eu acho mais interessante ou necessária. Conforme elas forem sendo adicionadas no oficial, eu vou deixando de dar suporte aqui. Obviamente as funções para o SDK Admin não devem ser utilizadas nas aplicações distribuíveis para usuários finais.
 
 Antes de qualquer coisa, você deve ter acesso a credenciais de serviço com suporte ao escopo do Firebase. 
 Você pode acessar as ``configurações do projeto`` e ir em ``contas de serviço`` para ter acesso as credenciais geradas pelo próprio Firebase.
