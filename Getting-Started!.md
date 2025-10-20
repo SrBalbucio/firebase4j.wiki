@@ -1,5 +1,11 @@
 Nesta Wiki não detalharei como criar um projeto ou conta no Firebase, pois a própria documentação oficial e tutoriais internet a fora já suprem essa necessidade. Portanto tenha isso como etapa inicial, ter um projeto criado e configurado.
 
+## Importe o Firebase4J
+
+O Firebase4J está disponível no Maven Repository da HyperPowered, [clique aqui para importar](https://maven.dev.hyperpowered.net/#/releases/balbucio/org/firebase4j/firebase4j).
+
+> ATENÇÃO! É necessário adicionar o repository da HyperPowered no projeto, caso contrário o artefato não será encontrado.
+
 ## Crie as credenciais
 
 Antes de criar o ``FirebaseOptions`` você deve criar um arquivo com as credenciais públicas que seu aplicativo irá utilizar para se comunicar com o Firebase. Essas credenciais devem ser salvas em um JSON dentro do classpath ou em um arquivo.
