@@ -6,7 +6,7 @@ O Firebase4J está disponível no Maven Repository da HyperPowered, [clique aqui
 
 > ATENÇÃO! É necessário adicionar o repository da HyperPowered no projeto, caso contrário o artefato não será encontrado.
 
-## Crie as credenciais
+## Encontrando as credenciais
 
 Antes de criar o ``FirebaseOptions`` você deve criar um arquivo com as credenciais públicas que seu aplicativo irá utilizar para se comunicar com o Firebase. Essas credenciais devem ser salvas em um JSON dentro do classpath ou em um arquivo.
 
